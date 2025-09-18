@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Genres</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="widget" role="region" aria-labelledby="genresHeading">
+    <h1 id="genresHeading">Vos genres</h1>
+
+    <label for="bookTitle">Titre du livre</label>
+    <input 
+      type="text" 
+      id="bookTitle" 
+      placeholder="ex. Dune" 
+      aria-label="Saisissez le titre du livre"
+    />
+
+    <label for="genre">Genre</label>
+    <select 
+      id="genre" 
+      aria-label="Sélectionnez le genre du livre"
+    >
+      <option value="Science Fiction">Science-fiction</option>
+      <option value="Fantasy">Fantastique</option>
+      <option value="Mystery">Mystère</option>
+      <option value="Romance">Romance</option>
+      <option value="Nonfiction">Documentaire</option>
+      <option value="Historical">Historique</option>
+      <option value="Horror">Horreur</option>
+      <option value="Other">Autre</option>
+    </select>
+
+    <div class="button-group" role="group" aria-label="Contrôles de la liste des genres">
+      <button onclick="addBook()" aria-label="Ajouter le livre et le genre à la liste">Ajouter</button>
+      <button onclick="clearInputs()" aria-label="Effacer les champs de saisie">Effacer</button>
+    </div>
+
+    <div 
+      class="genre-list" 
+      id="genreList" 
+      role="list" 
+      aria-label="Liste des livres et genres"
+    ></div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
+
